@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Plevyak;John;;;
+FN:John Plevyak
+ORG:
+EMAIL;TYPE=WORK;TYPE=pref:john@plevyak.com
+EMAIL;TYPE=HOME;TYPE=pref:jplevyak@gmail.com
+TEL;TYPE=CELL:+14156064628
+X-SOCIALPROFILE;type=linkedin:https://www.linkedin.com/in/johnplevyak/
+X-SOCIALPROFILE;type=github:https://github.com/jplevyak
+NOTE:Signal: jplevyak.51\nGoogle Chat: jplevyak@gmail.com
+END:VCARD
